@@ -1,0 +1,19 @@
+axis,what,pt,value
+x,grid line at tick,142.24880981445312,0
+x,grid line at tick,194.98423767089844,1
+x,grid line at tick,247.71971130371094,2
+x,grid line at tick,300.45513916015625,3
+x,grid line at tick,353.19061279296875,4
+x,grid line at tick,405.926025390625,5
+x,grid line at tick,458.6615295410156,6
+y,grid line at tick,88.01498413085938,25
+y,grid line at tick,119.08201599121094,20
+y,grid line at tick,150.14903259277344,15
+y,grid line at tick,181.21607971191406,10
+y,grid line at tick,212.28309631347656,5
+y,grid line at tick,243.3501739501953,0
+y,grid line at tick,274.41717529296875,-5
+y,grid line at tick,305.4842224121094,-10
+y,grid line at tick,336.55126953125,-15
+x,dashed line (legend: p=0.05),210.85922241210938,1.30103037641587
+y,dashed line (legend: BF threshold),206.06968688964844,6.000003642747018
